@@ -1,0 +1,75 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides/id.xml"
+
+# ===== NASIONAL INDONESIA =====
+#EXTINF:-1 group-title="INDONESIA NASIONAL",TVRI Nasional
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRI)/index.m3u8
+#EXTINF:-1 group-title="INDONESIA NASIONAL",TVRI World
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIWorld)/index.m3u8
+#EXTINF:-1 group-title="INDONESIA NASIONAL",TVRI Sport
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRISport)/index.m3u8
+
+# ===== NEWS INDONESIA =====
+#EXTINF:-1 group-title="NEWS INDONESIA",Metro TV
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
+#EXTINF:-1 group-title="NEWS INDONESIA",Kompas TV
+https://cdn-01.indostreamserver.com/live/kompastv/index.m3u8
+#EXTINF:-1 group-title="NEWS INDONESIA",CNN Indonesia
+https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8
+
+# ===== ENTERTAINMENT =====
+#EXTINF:-1 group-title="ENTERTAINMENT",RTV
+https://d2xz2v5wuvgur6.cloudfront.net/live/rtv/playlist.m3u8
+
+# ===== TVRI DAERAH =====
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Kepulauan Riau
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIKepri)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Riau
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIRiau)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Sumatera Barat
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRISumbar)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Jawa Barat
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIJabar)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Jawa Tengah
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIJateng)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Jawa Timur
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIJatim)/index.m3u8
+#EXTINF:-1 group-title="TVRI DAERAH",TVRI Bali
+https://ott.tvri.go.id/Content/HLS/Live/Channel(TVRIBali)/index.m3u8
+
+# ===== MALAYSIA TV =====
+#EXTINF:-1 group-title="MALAYSIA",TV1 Malaysia
+https://rtm1mobile.secureswiftcontent.com/Origin01/ngrp:RTM1.stream_all/playlist.m3u8
+#EXTINF:-1 group-title="MALAYSIA",TV2 Malaysia
+https://rtm2mobile.secureswiftcontent.com/Origin01/ngrp:RTM2.stream_all/playlist.m3u8
+#EXTINF:-1 group-title="MALAYSIA",TV Okey
+https://rtmokeymobile.secureswiftcontent.com/Origin01/ngrp:RTMOkey.stream_all/playlist.m3u8
+
+# ===== INTERNATIONAL NEWS =====
+#EXTINF:-1 group-title="INTERNATIONAL NEWS",NHK World
+https://nhkwlivehls-i.akamaihd.net/hls/live/2003458/nhkworld/master.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL NEWS",France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL NEWS",France 24 French
+https://static.france24.com/live/F24_FR_LO_HLS/live_web.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL NEWS",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 group-title="INTERNATIONAL NEWS",DW English
+https://dwamdstream103.akamaized.net/hls/live/2015525/dwstream103/index.m3u8
+
+# ===== EDUCATION =====
+#EXTINF:-1 group-title="EDUCATION",NASA TV
+https://ntv1.ntv2.nasa.gov/hls/live/2033701/NTV-Public/master.m3u8
+#EXTINF:-1 group-title="EDUCATION",UN TV
+https://live.un.org/english/index.m3u8
+
+# ===== DOCUMENTARY =====
+#EXTINF:-1 group-title="DOCUMENTARY",Love Nature
+https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY",Travel XP
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01306-cinedigmentertainment-travelxpenglish-samsungin/playlist.m3u8
+
+# ===== MUSIC =====
+#EXTINF:-1 group-title="MUSIC",4Music
+https://d35j504z0b39ri.cloudfront.net/out/v1/playlist.m3u8
+#EXTINF:-1 group-title="MUSIC",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
